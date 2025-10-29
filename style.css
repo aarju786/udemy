@@ -1,0 +1,146 @@
+nav {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 0px 10px;
+    border-bottom: 1px solid black;
+
+}
+
+.um {
+    display: flex;
+    height: 60px;
+    width: 120px;
+}
+
+#searchbar {
+    border: none;
+    outline: none;
+    width: 500px;
+    height: 10px;
+}
+
+.btn {
+    background-color: white;
+    text-align: center;
+    width: 80px;
+    height: 40px;
+    border-color: rgb(102, 33, 166);
+    border-radius: 5px;
+    color: rgb(102, 33, 166);
+
+}
+
+.btn1 {
+
+    background-color: rgb(102, 33, 166);
+    text-align: center;
+    width: 80px;
+    height: 40px;
+    border-color: rgb(102, 33, 166);
+    border-radius: 5px;
+
+}
+
+.btn2 {
+    background-color: white;
+    text-align: center;
+    width: 40px;
+    height: 40px;
+    border-color: rgb(102, 33, 166);
+    border-radius: 5px;
+}
+
+.as :hover {
+    background-color: rgb(218, 195, 240);
+    border-radius: 5px;
+    color: rgb(102, 33, 166);
+    padding: 10px;
+}
+
+.us :hover {
+    background-color: rgb(218, 195, 240);
+    border-radius: 5px;
+    color: rgb(102, 33, 166);
+    padding: 6px;
+}
+
+.box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 4px;
+
+
+}
+
+.img {
+    height: 390.94px;
+    width: 1292px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 324.64px;
+    width: 418px;
+    border: 0.5px;
+    border-radius: 5px;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.ul {
+    border: 0.5px solid;
+    border-radius: 5px;
+    padding: 3px;
+    margin-top: 10px;
+
+}
+
+.li {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.a:hover{
+    border-bottom: 2px solid black;
+
+
+}
+.ig{
+    display: flex;
+    justify-content: space-between;
+}
+.ab {
+     margin-top: 40px;
+     padding: 10px;
+     background-color: rgb(216, 215, 215);
+ }
+
+ .av:hover {
+     background-color: rgb(218, 185, 218);
+     width: 300px;
+     height: 25px;
+     padding: 5px;
+     border-radius: 6px;
+ }
+
+ .lii{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+ }
+
+ .ul1{
+    border: 1px solid;
+    border-radius: 5px;
+    padding: 2px;
+    margin-top: 10px;
+ }
+
+ .st{
+   border: 1px solid rgb(101, 57, 143); ;
+    color:rgb(101, 57, 143); 
+    padding: 18px;
+    border-radius: 6px;
+ }
